@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+ul{
+    list-style-type: none;
+}
+
+img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.main{
+    padding: 2rem 3rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    gap: 1rem;
+}
+
+.search form{
+    display: flex;
+    gap: 1rem;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: .5rem;
+    border: 1px solid #ddd;
+}
+
+.action-group{
+    display: flex;
+    gap: 1rem;
+}
+
+.btn, button{
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: .25rem;
+}
+
+.add-btn{
+    background-color: #4CAF50;
+    color: white;
+}
+
+.search-btn{
+    background-color: #008CBA;
+    color: white;
+}
+
+input, select, textarea{
+    padding: 0.5rem .75rem;
+    border: 1px solid grey;
+    border-radius: .25rem;
+}
+
+.delete-btn{
+    background-color: #f44336;
+    color: white;
+}
+
+
+
+tbody tr:nth-child(odd){
+    background-color: #f2f2f2;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 3rem;
+}
+
+.title{
+    font-size: 2rem;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: grey;
+}
+
+.action{
+    text-decoration: none !important;
+}
+.edit-btn.green{
+    background-color: #4CAF50;
+    color: white;
+}
+
+.logo{
+    height: 80px;
+    width: 80px;
+}
